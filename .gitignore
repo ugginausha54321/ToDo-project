@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Database
+db.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Django specific
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+*.pyproj
+
+# Migrations (optional, keep if needed for production)
+*/migrations/__pycache__/
